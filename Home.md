@@ -1,6 +1,8 @@
 Advices for constructing functions: 
 * Try to construct functions with predetermined objectives. 
 * Avoid creating big functions. Big functions make the task of reading the code very time consuming and difficult.
+* If you add a new function to the package, lets say "function1" you will need to create testCases for us to evaluate the correctness of this function. These test cases must contain the expected output from the program, so that anyone working on it has a way to evaluate the function later.
+
 * Create the code for each function in a separate file and insert the GPL header in each of them. 
 
 Advices for working on the project:
