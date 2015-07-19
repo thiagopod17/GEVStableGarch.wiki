@@ -19,3 +19,4 @@ General advices and conventions:
 Advices for working on the project:
   * Modify files inside RSTUDIO. Even if you only wants to change a file name you must do it inside RSTUDIO.
   * Do not use RSTUDIO for committing to github. Instead, use the Github software installed in your computer to commit the project.
+  * Good practice in writing code: https://git.libssh.org/projects/libssh.git/tree/README.CodingStyle
